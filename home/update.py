@@ -1,3 +1,4 @@
+'''This script updates the files in this directory according to the user executing this script'''
 import os
 
 files = ["bashrc", "vimrc", "tmux.conf"]
