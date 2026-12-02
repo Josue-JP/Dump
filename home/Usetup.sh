@@ -77,8 +77,8 @@ BASH_RC="$HOME/.bashrc"
 
 # Use the variables
 printf '%s\n' "$bashrc" >> $BASH_RC
-printf '%s\n' "$vimrc" >> $VIMRC
-printf '%s\n' "$tmuxconf" >> $TMUX_CONF
+printf '%s\n' "$vimrc" > $VIMRC
+printf '%s\n' "$tmuxconf" > $TMUX_CONF
 
 
 # Install vim-plug first

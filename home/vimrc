@@ -14,13 +14,14 @@ if &compatible
 endif
 
 " Initialize vim-plug
-call plug#begin('~/.vim/plugged')
+call plug#begin(expand('~/.vim/plugged'))
 
 " Plugins
 Plug 'easymotion/vim-easymotion'
 
 " End vim-plug setup
 call plug#end()
+
 
 
 " Built-in Plugins
